@@ -1,16 +1,96 @@
-# React + Vite
+# 🎓 Smart Attendance Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A smart and user-friendly web application designed to help students
+manage their attendance, monitor attendance percentages, and
+make informed academic decisions.
 
-Currently, two official plugins are available:
+## 📌 About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Smart Attendance Tracker is a web-based attendance management
+application that aims to simplify attendance tracking for students.
 
-## React Compiler
+The application will allow students to manage subjects, record
+attendance, monitor attendance percentages, and receive intelligent
+recommendations to maintain their attendance requirements.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
 
-## Expanding the ESLint configuration
+### Current Features
+- Responsive homepage
+- Simple and clean user interface
+- React-based application structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Upcoming Features
+- Student dashboard
+- Subject-wise attendance management
+- Daily attendance tracking
+- Automatic attendance percentage calculation
+- Attendance shortage alerts
+- Attendance calendar
+- Attendance analytics and visualizations
+- Smart attendance recommendations
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+### Planned Backend
+- Node.js
+- Express.js
+- MongoDB
+
+### Development Tools
+- Visual Studio Code
+- Git
+- GitHub
+
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/shamyukthaa2408/Smart-Attendance-Tracker.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd Smart-Attendance-Tracker
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the localhost URL displayed in the terminal.
+
+## 🎯 Project Objectives
+
+- Simplify attendance management for students.
+- Provide accurate attendance percentage calculations.
+- Help students maintain required attendance levels.
+- Visualize attendance records through interactive dashboards.
+- Provide personalized attendance recommendations.
+
+
+## 📊 Project Status
+
+🚧 **Under Development**
+
+The initial React application and homepage have been completed.
+Additional features are being developed.
+
